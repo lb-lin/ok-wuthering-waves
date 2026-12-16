@@ -78,3 +78,6 @@ repo/
 
 assets/result.json
 /.reviews/
+
+/.runtime/
+/runtime.zip
